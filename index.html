@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MathKids</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <section class="hero" >
+        <div class="logo-top">
+            <img src="photos/Logo.mathkids2.PNG" alt="MathKids">
+        </div>
+
+        <div class="container">
+            <div class="hero-content">
+
+                <div class="logo-card"><img src="photos/Logo.mathkids2.PNG" alt="" width="200"></div>
+
+                <h1>MathKids</h1>
+
+                <p>Estimule o aprendizado em lógica e matemática de crianças de 4 a 10 anos</p>
+
+                <div class="buttons">
+
+                        <a class="btn-primary" href="#jogar">Começar agora</a>
+                        
+                        <a class="btn-secondary" href="#tutorial">Tutorial</a>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- SEÇÃO 2 BENEFICIOS -->
+
+    <section class="beneficios">
+
+    <h2>Benefícios do MathKids</h2>
+
+    <div class="beneficios-grid">
+
+        <div class="beneficio-card">
+            <div class="icone"><img src="photos/o-saco-da-escola.png" width="70px" alt="mochila"></div>
+            <h3>Preparar para a escola</h3>
+            <p>Desenvolve habilidades importantes para o aprendizado.</p>
+        </div>
+
+        <div class="beneficio-card">
+            <div class="icone"><img src="photos/controle.png" width="70px" alt="controle"></div>
+            <h3>Lazer educativo</h3>
+            <p>Aprender brincando através de desafios divertidos.</p>
+        </div>
+
+        <div class="beneficio-card">
+            <div class="icone"><img src="photos/cerebro.png" width="70px" alt=""></div>
+            <h3>Melhora da lógica</h3>
+            <p>Estimula o raciocínio e a resolução de problemas.</p>
+        </div>
+
+        <div class="beneficio-card">
+            <div class="icone"><img src="photos/pilha-de-livros.png" width="70px" alt=""></div>
+            <h3>Melhor desempenho escolar</h3>
+            <p>Reforça conteúdos vistos na escola.</p>
+        </div>
+
+        <div class="beneficio-card">
+            <div class="icone"><img src="photos/trofeu.png" width="70px" alt=""></div>
+            <h3>Preparar para competições</h3>
+            <p>Treina habilidades matemáticas e lógicas avançadas.</p>
+        </div>
+
+    </div>
+
+</section>
+<!-- /* SEÇÃO 3 TUTORIAL */ -->
+<section class="tutorial" id="tutorial">
+
+    <h2>Como Jogar</h2>
+
+    <p class="tutorial-subtitle">
+        Aprenda matemática brincando e acumule pontos para desbloquear novos desafios!
+    </p>
+
+    <div class="tutorial-grid">
+
+        <!-- FASE 1 -->
+        <div class="tutorial-card">
+
+            <h3>1️⃣ Contagem</h3>
+
+            <div class="matriz">
+
+                <div class="quadrado ativo"></div>
+                <div class="quadrado ativo"></div>
+                <div class="quadrado ativo"></div>
+
+                <div class="quadrado ativo"></div>
+                <div class="quadrado ativo"></div>
+                <div class="quadrado"></div>
+
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+
+            </div>
+
+            <p>
+                Selecione a quantidade de quadrados solicitada pelo desafio.
+            </p>
+
+            <span class="pontos">⭐ +100 pontos</span>
+
+        </div>
+
+        <!-- FASE 2 -->
+        <div class="tutorial-card">
+
+            <h3>2️⃣ Identificação</h3>
+
+            <div class="operacao">
+                3 + 2
+            </div>
+
+            <p>
+                Observe as matrizes e identifique os números representados.
+            </p>
+
+            <span class="pontos">⭐ +100 pontos</span>
+
+        </div>
+
+        <!-- FASE 3 -->
+        <div class="tutorial-card">
+
+            <h3>3️⃣ Soma</h3>
+
+            <div class="operacao">
+                3 + 2 = 5
+            </div>
+
+            <p>
+                Resolva a operação escolhendo o resultado correto.
+            </p>
+
+            <span class="pontos">⭐ +100 pontos</span>
+
+        </div>
+
+        <!-- PROGRESSÃO -->
+        <div class="tutorial-card destaque">
+
+            <h3>🚀 Avance!</h3>
+
+            <div class="trofeu">
+                🏆
+            </div>
+
+            <p>
+                Continue acertando para desbloquear operações mais difíceis,
+                ganhar mais pontos e avançar de nível.
+            </p>
+
+            <span class="pontos">⭐ Mais desafios</span>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- SEÇÃO 4 -->
+<section class="jogar" id="jogar">
+
+    <h2>🎮 Escolha sua Operação</h2>
+
+    <p class="jogar-subtitle">
+        Ganhe pontos, avance de nível e torne-se um mestre da matemática!
+    </p>
+
+    <div class="operacoes">
+
+        <div class="operacao-card soma">
+
+            <div class="icone">➕</div>
+
+            <div class="conteudo">
+                <h3>Soma</h3>
+
+                <p>
+                    Aprenda a juntar quantidades e resolver desafios.
+                </p>
+
+                <span>⭐ Fácil</span>
+            </div>
+
+            <a href="soma.html" class="btn-jogar">
+                Jogar
+            </a>
+
+        </div>
+
+        <div class="operacao-card subtracao">
+
+            <div class="icone">➖</div>
+
+            <div class="conteudo">
+                <h3>Subtração</h3>
+
+                <p>
+                    Descubra quantos elementos faltam.
+                </p>
+
+                <span>⭐⭐ Médio</span>
+            </div>
+
+            <a href="sub.html" class="btn-jogar">
+                Jogar
+            </a>
+
+        </div>
+
+        <div class="operacao-card multiplicacao">
+
+            <div class="icone">✖</div>
+
+            <div class="conteudo">
+                <h3>Multiplicação</h3>
+
+                <p>
+                    Multiplique valores e ganhe mais pontos.
+                </p>
+
+                <span>⭐⭐⭐ Difícil</span>
+            </div>
+
+            <a href="mult.html" class="btn-jogar">
+                Jogar
+            </a>
+
+        </div>
+
+        <div class="operacao-card divisao">
+
+            <div class="icone">➗</div>
+
+            <div class="conteudo">
+                <h3>Divisão</h3>
+
+                <p>
+                    Enfrente os desafios mais avançados.
+                </p>
+
+                <span>⭐⭐⭐⭐ Expert</span>
+            </div>
+
+            <a href="divisao.html" class="btn-jogar">
+                Jogar
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+<script src="menu.js"></script>
+</body>
+</html>
